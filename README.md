@@ -1,16 +1,13 @@
-## Hi there 👋
+# hi, onlyz3s7yvibes here 👋
 
-<!--
-**onlyz3s7yvibes/onlyz3s7yvibes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Australia.
 
-Here are some ideas to get you started:
+- 📝 I keep notes about performance tuning
+- ✨ I prefer boring solutions that work
+- 🔭 Currently working on performance tuning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=onlyz3s7yvibes&hide_border=true&theme=onedark" alt="Commit streak" />
+
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=onlyz3s7yvibes&hide_border=true&theme=github" alt="Contribution graph" />
+
+<img src="https://img.shields.io/badge/Git-e3b341?style=for-the-badge&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Linux-e3b341?style=for-the-badge&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/WebAssembly-e3b341?style=for-the-badge&logoColor=white" alt="WebAssembly" /> <img src="https://img.shields.io/badge/Rust-e3b341?style=for-the-badge&logoColor=white" alt="Rust" />
